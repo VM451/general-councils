@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="440" viewBox="0 0 1200 440"
+     role="img" aria-labelledby="title desc">
+  <title id="title">Software Engineer Council</title>
+  <desc id="desc">An AI agent skill: thirteen engineers interrogate your idea, and a debated PRD or stack choice comes out in a single session.</desc>
+
+  <rect width="1200" height="440" rx="26" fill="#F6F3EC"/>
+
+  <!-- eyebrow -->
+  <text x="64" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+        font-size="19" fill="#6E6659">AI AGENT SKILL &#183; SIMULATED BOARD OF ENGINEERS</text>
+
+  <!-- title -->
+  <text x="60" y="136" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif"
+        font-size="58" font-weight="800" fill="#1B1712">Software Engineer Council</text>
+
+  <!-- rule -->
+  <line x1="64" y1="164" x2="1136" y2="164" stroke="#DCD5C3" stroke-width="2"/>
+
+  <!-- value -->
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif"
+     font-size="24" fill="#1B1712">
+    <text x="64" y="214">Thirteen engineers interrogate your idea.</text>
+    <text x="64" y="248">Out comes a debated PRD or stack choice &#8212;</text>
+    <text x="64" y="282">in a single session.</text>
+  </g>
+
+  <!-- invocation chip -->
+  <rect x="64" y="306" width="588" height="46" rx="10" fill="#1B1712"/>
+  <text x="88" y="336" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+        font-size="20" fill="#F6F3EC">Run a council: SwiftData vs GRDB for my app</text>
+
+  <!-- metadata -->
+  <text x="64" y="388" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif"
+        font-size="18" fill="#6E6659">13 panelists + advocate &#183; cited claims only &#183; ten-minute decisions</text>
+
+  <!-- column divider -->
+  <line x1="724" y1="196" x2="724" y2="392" stroke="#DCD5C3" stroke-width="2"/>
+
+  <!-- session anatomy -->
+  <g>
+    <text x="756" y="216" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+          font-size="18" fill="#6E6659">ANATOMY OF A SESSION</text>
+    <line x1="764" y1="230" x2="764" y2="380" stroke="#DCD5C3" stroke-width="2"/>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#A63D22">
+      <g>
+        <rect x="744" y="234" width="40" height="24" rx="6" fill="#F6F3EC" stroke="#A63D22" stroke-width="2"/>
+        <text x="752" y="252">01</text>
+        <text x="800" y="252" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="20" fill="#1B1712">Question &#38; stakes</text>
+      </g>
+      <g>
+        <rect x="744" y="262" width="40" height="24" rx="6" fill="#F6F3EC" stroke="#A63D22" stroke-width="2"/>
+        <text x="752" y="280">02</text>
+        <text x="800" y="280" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="20" fill="#1B1712">Seat the bench</text>
+      </g>
+      <g>
+        <rect x="744" y="290" width="40" height="24" rx="6" fill="#F6F3EC" stroke="#A63D22" stroke-width="2"/>
+        <text x="752" y="308">03</text>
+        <text x="800" y="308" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="20" fill="#1B1712">Real-user test</text>
+      </g>
+      <g>
+        <rect x="744" y="318" width="40" height="24" rx="6" fill="#F6F3EC" stroke="#A63D22" stroke-width="2"/>
+        <text x="752" y="336">04</text>
+        <text x="800" y="336" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="20" fill="#1B1712">Opening positions</text>
+      </g>
+      <g>
+        <rect x="744" y="346" width="40" height="24" rx="6" fill="#F6F3EC" stroke="#A63D22" stroke-width="2"/>
+        <text x="752" y="364">05</text>
+        <text x="800" y="364" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="20" fill="#1B1712">Cross-examination</text>
+      </g>
+      <g>
+        <rect x="744" y="374" width="40" height="24" rx="6" fill="#F6F3EC" stroke="#A63D22" stroke-width="2"/>
+        <text x="752" y="392">06</text>
+        <text x="800" y="392" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="20" fill="#1B1712">Synthesis &#8594; PRD</text>
+      </g>
+    </g>
+  </g>
+</svg>

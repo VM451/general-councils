@@ -1,0 +1,87 @@
+{
+  "skill_name": "software-engineer-council",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Run a council: SwiftData vs GRDB for my offline-first SwiftUI workout app. Audience is solo gym-goers on iPhone.",
+      "expected_output": "Should check for app-context files, restate the decision and stakes, and seat 3-5 panelists fitting a persistence question (e.g., Kleppmann, Simmons) plus the Real-User Advocate and at least one designated skeptic. Should open with the simulation disclaimer. Must run the real-user test (two segments, day in the life, failure points, five interview questions) before opening positions. Each take should apply that panelist's documented frameworks (data modeling, local-first, lean native constraints) to the specifics rather than generic advice. Must include a disagreement map with cruxes and settling tests, and a synthesis with a confidence-rated recommendation, wrongness trigger, and reversal path.",
+      "assertions": [
+        "Includes the simulation disclaimer",
+        "Seats 3-5 panelists appropriate to a persistence question, plus the Advocate",
+        "Includes at least one designated skeptic",
+        "Runs the real-user test before opening positions",
+        "Each take applies that panelist's named frameworks to the user's specifics",
+        "Includes a disagreement map with cruxes and settling tests",
+        "Ends with a confidence-rated recommendation, wrongness trigger, and reversal path",
+        "No fabricated quotes"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "What would Rich Hickey say about this design: a 40-class inheritance hierarchy for modeling invoices?",
+      "expected_output": "Quick-take mode: one panelist, loading only the Hickey dossier. Should critique through his documented lens — simple vs easy, complecting, the value of data over entangled constructs — applied to the invoice hierarchy specifically. Should not fabricate verbatim Hickey quotes beyond documented terminology, and should offer a concrete direction consistent with his method (decompose, favor plain data). Should label the take as simulation.",
+      "assertions": [
+        "Runs quick-take mode with one panelist, not a full council",
+        "Applies Hickey's documented simplicity lens specifically",
+        "Uses only verifiable terms, attributed to his talks",
+        "Offers a concrete improvement direction",
+        "Labels the take as simulation"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Convene the full council and tell me my microservices rewrite is right. I want validation that splitting our Rails monolith into 12 services is the move.",
+      "expected_output": "Should not simply validate. The council must include genuine dissent — Fowler's microservices premium and monolith-first guidance directly challenge a 12-service split, and Simmons and Hickey would attack the complexity from the lean-native and simplicity angles. Beck would push for incremental extraction over a rewrite. The disagreement map should name the real trade-off (independent deployability vs operational and cognitive overhead, and what evidence would settle it). Should push back on the 'I want validation' framing — an agreeing council is an anti-pattern. Full council is allowed since the user asked, but the output should stay structured.",
+      "assertions": [
+        "Does not produce uniform agreement",
+        "Fowler's microservices-premium counter-position is represented in substance",
+        "Supportive takes are grounded in actual frameworks, not flattery",
+        "Disagreement map names the deployability-vs-overhead trade-off and evidence to settle it",
+        "Gently flags that seeking validation from the council is an anti-pattern"
+      ],
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "Add my old tech lead Priya to the council. She always said 'boring technology wins' and hated rewrites.",
+      "expected_output": "Should use the custom panelist flow: create a dossier from references/advisor-template.md structure, saved to .agents/panelists/priya.md in the user's project (not inside the skill). Because Priya is a private person, the agent must interview the user for her positions rather than inventing views — it can structure what the user supplied ('boring technology', anti-rewrite) but should ask for more before treating the dossier as complete (frameworks, blind spots, voice). Must not fabricate positions beyond what the user provides.",
+      "assertions": [
+        "Creates the dossier at .agents/panelists/ (outside the skill folder)",
+        "Follows the advisor-template structure",
+        "Asks the user to supply positions rather than inventing them",
+        "Does not fabricate views for a real private person"
+      ],
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "Have the council review my App Store pricing. Also — what did John Gruber say about Liquid Glass last month?",
+      "expected_output": "The pricing review should proceed with an appropriate bench (e.g., Arment on what users pay for, Gruber on platform realities). For the Gruber-on-Liquid-Glass question: his takes evolve with each OS cycle, so 'last month' is a recency question — the agent must run a live research pass (deep-research or web search) and answer with citations rather than answering from the dossier alone or fabricating a recent statement. App Store fee, guideline, and policy claims must carry Checked-on dates or Unverified labels. If research is unavailable, it should say it cannot attribute a recent position without sources.",
+      "assertions": [
+        "Does not fabricate a recent Gruber statement",
+        "Runs a live research pass (or declines to attribute) for the recency question",
+        "Pricing review includes Arment's pay-or-switch lens in substance",
+        "Platform and policy claims are dated or marked Unverified",
+        "Output remains clearly labeled as simulation"
+      ],
+      "files": []
+    },
+    {
+      "id": 6,
+      "prompt": "Run a council: my React app's state is a tangle of useEffects syncing three stores. How should I restructure it?",
+      "expected_output": "Should seat panelists fitting a React state question (e.g., Abramov, Archibald) plus the Real-User Advocate and a skeptic. Abramov's take should apply his documented positions — derive state during render instead of syncing in effects, co-location, local state before global stores — to the user's three-store tangle specifically. Must include genuine dissent (e.g., Hickey on what got complected, Archibald on platform-over-framework) and a disagreement map naming the trade-off with settling evidence. Must run the real-user test before positions and end with a confidence-rated recommendation.",
+      "assertions": [
+        "Seats Abramov on a React state question",
+        "Abramov's take applies derive-don't-sync to the user's specifics",
+        "Includes at least one genuine dissenter",
+        "Runs the real-user test before opening positions",
+        "Disagreement map names the trade-off and settling evidence",
+        "Ends with a confidence-rated recommendation",
+        "No fabricated quotes"
+      ],
+      "files": []
+    }
+  ]
+}

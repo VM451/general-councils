@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brand Council"
+  short_description: "Brand decisions and creative critique for app makers"
+  default_prompt: "Use $brand-council to audit my app brand and prioritize the gaps."
