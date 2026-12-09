@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="350" viewBox="0 0 1200 350"
+     role="img" aria-labelledby="title desc">
+  <title id="title">How a council session runs</title>
+  <desc id="desc">Five stages: Ask with evidence, Seat three to five advisors plus a dissenter, Takes grounded in published work, Clash where the dissenter challenges the strongest claim, Decide with a recommendation and handoffs.</desc>
+
+  <rect width="1200" height="350" rx="26" fill="#F6F3EC"/>
+
+  <text x="64" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+        font-size="40" font-weight="700" fill="#1B1712">How a session runs</text>
+  <text x="64" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+        font-size="18" letter-spacing="2" fill="#6E6659">SAME PROTOCOL IN EVERY COUNCIL &#183; CLASH IS THE POINT</text>
+
+  <!-- Stage cards -->
+  <g id="stages" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+    <g>
+      <rect x="64" y="140" width="196" height="118" rx="14" fill="#FFFDF8" stroke="#DCD5C3" stroke-width="1.5"/>
+      <text x="84" y="178" font-size="19" font-weight="700" letter-spacing="2" fill="#A63D22">1 &#183; ASK</text>
+      <text x="84" y="208" font-size="20" fill="#3A342A">Your decision,</text>
+      <text x="84" y="234" font-size="20" fill="#3A342A">plus the evidence</text>
+    </g>
+    <g>
+      <rect x="286" y="140" width="196" height="118" rx="14" fill="#FFFDF8" stroke="#DCD5C3" stroke-width="1.5"/>
+      <text x="306" y="178" font-size="19" font-weight="700" letter-spacing="2" fill="#A63D22">2 &#183; SEAT</text>
+      <text x="306" y="208" font-size="20" fill="#3A342A">3&#8211;5 advisors,</text>
+      <text x="306" y="234" font-size="20" fill="#3A342A">dissenter included</text>
+    </g>
+    <g>
+      <rect x="508" y="140" width="196" height="118" rx="14" fill="#FFFDF8" stroke="#DCD5C3" stroke-width="1.5"/>
+      <text x="528" y="178" font-size="19" font-weight="700" letter-spacing="2" fill="#A63D22">3 &#183; TAKES</text>
+      <text x="528" y="208" font-size="20" fill="#3A342A">Grounded in</text>
+      <text x="528" y="234" font-size="20" fill="#3A342A">published work</text>
+    </g>
+    <g>
+      <rect x="730" y="140" width="196" height="118" rx="14" fill="#A63D22"/>
+      <text x="750" y="178" font-size="19" font-weight="700" letter-spacing="2" fill="#F6F3EC">4 &#183; CLASH</text>
+      <text x="750" y="208" font-size="20" fill="#FFFFFF">Dissenter attacks</text>
+      <text x="750" y="234" font-size="20" fill="#FFFFFF">the strongest claim</text>
+    </g>
+    <g>
+      <rect x="952" y="140" width="184" height="118" rx="14" fill="#FFFDF8" stroke="#DCD5C3" stroke-width="1.5"/>
+      <text x="972" y="178" font-size="19" font-weight="700" letter-spacing="2" fill="#A63D22">5 &#183; DECIDE</text>
+      <text x="972" y="208" font-size="20" fill="#3A342A">Call, confidence,</text>
+      <text x="972" y="234" font-size="20" fill="#3A342A">next handoff</text>
+    </g>
+  </g>
+
+  <!-- Arrows -->
+  <g stroke="#6E6659" stroke-width="2.5" fill="none">
+    <path d="M264 199 H280 M280 199 l-8 -6 M280 199 l-8 6"/>
+    <path d="M486 199 H502 M502 199 l-8 -6 M502 199 l-8 6"/>
+    <path d="M708 199 H724 M724 199 l-8 -6 M724 199 l-8 6"/>
+    <path d="M930 199 H946 M946 199 l-8 -6 M946 199 l-8 6"/>
+  </g>
+
+  <text x="64" y="306" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+        font-size="19" fill="#6E6659">ON A NEW PROJECT: PRODUCT &#8594; BRAND + MARKETING &#8594; SOFTWARE</text>
+</svg>
