@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="430" viewBox="0 0 1200 430"
+     role="img" aria-labelledby="title desc">
+  <title id="title">General Councils</title>
+  <desc id="desc">Four AI agent skills: simulated product, software, brand, and marketing boards that argue over a decision, seat a dissenter, and end with a recommendation.</desc>
+
+  <defs>
+    <clipPath id="board-clip"><rect x="636" y="48" width="500" height="334" rx="16"/></clipPath>
+  </defs>
+
+  <rect width="1200" height="430" rx="26" fill="#F6F3EC"/>
+
+  <!-- Title block -->
+  <g id="title-block">
+    <text x="64" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+          font-size="19" letter-spacing="3" fill="#6E6659">AI AGENT SKILLS &#183; FOUR SIMULATED BOARDS</text>
+
+    <text x="62" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+          font-size="72" font-weight="700" fill="#1B1712">General Councils</text>
+
+    <rect x="64" y="190" width="72" height="6" rx="3" fill="#A63D22"/>
+
+    <text x="64" y="248" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+          font-size="27" fill="#3A342A">Four boards that argue your decision</text>
+    <text x="64" y="286" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+          font-size="27" fill="#3A342A">before you commit to it.</text>
+
+    <!-- four seats: one dissents -->
+    <g id="seats">
+      <circle cx="74" cy="328" r="10" fill="none" stroke="#1B1712" stroke-width="3"/>
+      <circle cx="106" cy="328" r="10" fill="none" stroke="#1B1712" stroke-width="3"/>
+      <circle cx="138" cy="328" r="10" fill="none" stroke="#1B1712" stroke-width="3"/>
+      <circle cx="170" cy="328" r="10" fill="#A63D22" stroke="#A63D22" stroke-width="3"/>
+      <text x="196" y="336" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+            font-size="18" fill="#6E6659">EVERY SESSION SEATS A DISSENTER</text>
+    </g>
+
+    <text x="64" y="382" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+          font-size="18" fill="#6E6659">PRODUCT &#183; SOFTWARE &#183; BRAND &#183; MARKETING</text>
+  </g>
+
+  <!-- Session board: real project material -->
+  <g id="session-board">
+    <rect x="636" y="48" width="500" height="334" rx="16" fill="#FFFDF8" stroke="#DCD5C3" stroke-width="1.5"/>
+    <g clip-path="url(#board-clip)">
+      <text x="676" y="96" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+            font-size="18" letter-spacing="2" fill="#6E6659">A SESSION, IN SHORT</text>
+
+      <text x="676" y="140" font-family="Georgia, 'Songti SC', serif" font-style="italic"
+            font-size="26" fill="#1B1712">&#8220;Should we build this feature at all?&#8221;</text>
+
+      <!-- seated advisors -->
+      <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="21" fill="#3A342A">
+        <text x="676" y="192"><tspan font-weight="700" fill="#1B1712">Cagan</tspan> — name the four risks first</text>
+        <text x="676" y="226"><tspan font-weight="700" fill="#1B1712">Patton</tspan> — slice the walking skeleton</text>
+        <text x="676" y="260"><tspan font-weight="700" fill="#1B1712">Olsen</tspan> — where is the fit evidence?</text>
+      </g>
+      <rect x="676" y="278" width="5" height="26" rx="2.5" fill="#A63D22"/>
+      <text x="694" y="299" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+            font-size="21" fill="#3A342A"><tspan font-weight="700" fill="#1B1712">Wodtke</tspan> — what dies to fund it?</text>
+      <text x="1040" y="299" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+            font-size="16" fill="#A63D22">DISSENTER</text>
+
+      <line x1="676" y1="326" x2="1096" y2="326" stroke="#DCD5C3" stroke-width="1.5"/>
+      <text x="676" y="358" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+            font-size="19" fill="#1B1712">SYNTHESIS &#8594; MVP SLICE + CHEAPEST TEST</text>
+    </g>
+  </g>
+</svg>
