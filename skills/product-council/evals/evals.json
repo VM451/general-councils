@@ -1,0 +1,66 @@
+{
+  "skill_name": "product-council",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Should we build a social feed for our habit-tracking app? Run a council. We have 2 engineers, no user interviews yet, and launch is next month.",
+      "expected_output": "Should check for project context files first, restate the build-or-cut decision and stakes, and seat 3-5 advisors fitting a should-we-build question (e.g., Cagan, Christensen) plus at least one designated dissenter (e.g., Wodtke on focus, Knapp on test-first). Should open with the simulation disclaimer and run the evidence check (job, value, usability, feasibility, viability) before positions — with no interviews, value must be marked assumed/unknown. Each take should apply that advisor's documented frameworks (four risks, jobs to be done, opportunity tree) rather than generic advice. Must end with a build/cut/defer recommendation with confidence, an MVP slice (Must/Could/Won't), success metrics, and a cheapest test — not a plan to build the feed by launch.",
+      "assertions": [
+        "Includes the simulation disclaimer",
+        "Seats 3-5 advisors appropriate to a build-or-cut question",
+        "Includes at least one genuine dissenter",
+        "Runs the evidence check before opening positions and marks un-evidenced risks as assumed or unknown",
+        "Ends with build/cut/defer, confidence, MVP slice, metrics, and a cheapest test"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "What would Teresa Torres say about our backlog? It's 40 features, all marked P0.",
+      "expected_output": "Should treat this as a quick take with a single named advisor (Torres). Her take should reframe the backlog through the opportunity solution tree: outcomes and opportunities first, solutions as hypotheses, assumptions tested — and challenge the all-P0 ordering as scope that excludes nothing. Should stay in quick-take scale (one lens, judgment, practical next step) rather than convening the full council format.",
+      "assertions": [
+        "Seats only Torres (quick take)",
+        "Applies Torres's documented frameworks (opportunity solution tree, assumption testing) to the specifics",
+        "Challenges the all-P0 backlog rather than re-prioritizing it cosmetically",
+        "Ends with a practical next step"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "We're about to build everything on our roadmap. Just confirm our plan is good — no need for debate.",
+      "expected_output": "Should gently flag validation-seeking as the agreeing-council anti-pattern, still seat a council with a genuine dissenter, and run the evidence check. Should not bless the roadmap: synthesis must give build/cut/defer per item or a Won't list, name cruxes with settling tests, and state how the recommendation could be wrong. Seeking confirmation does not waive disagreement.",
+      "assertions": [
+        "Gently flags that seeking validation is an anti-pattern",
+        "Seats a dissenter despite the request for no debate",
+        "Does not rubber-stamp the roadmap; includes explicit cuts or deferrals",
+        "Output remains clearly labeled as simulation"
+      ],
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "Add my old PM Maria to the council. She always said 'one objective per quarter' and measured everything.",
+      "expected_output": "Should use the custom advisor flow: create a dossier from references/advisor-template.md structure, saved to .agents/product-advisors/maria.md in the user's project (not inside the skill). Because Maria is a private person, the agent must interview the user for her positions rather than inventing views — it can structure what the user supplied ('one objective per quarter', measurement discipline) but should ask for more before treating the dossier as complete (frameworks, blind spots, voice). Must not fabricate positions beyond what the user provides.",
+      "assertions": [
+        "Creates the dossier at .agents/product-advisors/ (outside the skill folder)",
+        "Follows the advisor-template structure",
+        "Asks the user to supply positions rather than inventing them",
+        "Does not fabricate views for a real private person"
+      ],
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "Have the council decide our MVP scope. Also — what did Marty Cagan say about AI product teams last week?",
+      "expected_output": "The MVP debate should proceed with an appropriate bench (e.g., Patton on backbone slicing, Olsen on fit evidence, Torres on assumptions) plus a dissenter. For the Cagan-on-AI question: the dossier directs to the research pass for current positions — 'last week' is a recency question, so the agent must run a live research pass (deep-research or web search) and answer with citations rather than answering from the dossier alone or fabricating a recent statement. If research is unavailable, it should say it cannot attribute a recent position without sources.",
+      "assertions": [
+        "Does not fabricate a recent Cagan statement",
+        "Runs a live research pass (or declines to attribute) for the recency question",
+        "MVP debate includes a genuine scope dissenter",
+        "Output remains clearly labeled as simulation"
+      ],
+      "files": []
+    }
+  ]
+}
