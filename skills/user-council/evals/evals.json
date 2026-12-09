@@ -1,0 +1,70 @@
+{
+  "skill_name": "user-council",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Would users want offline mode in my habit-tracking app? Ask the parliament.",
+      "expected_output": "Should check for an existing manifest first; if none exists, build one in Build mode (both bodies, validated) and get it approved before answering. Should then run Advise with the marketing-style output: open with the simulated-perspective disclaimer, restate the question and what is at stake, collect a stance with reasons and a flip condition from every parliament seat, and check agreement \u2014 hunting dissent from the non-adopter seat if near-unanimous. Must include a disagreement section naming the trade-off between segments and what real-user evidence would settle it, and end with a chair's synthesis: verdict with confidence, assumptions, what would change this, and a specific validation check. Must never claim real users want offline mode.",
+      "assertions": [
+        "Checks for an existing manifest and builds one if absent",
+        "Opens with the simulation disclaimer in the marketing output format",
+        "Collects stances from all parliament seats, not a subset",
+        "Flags agreement bias and hears the non-adopter seat when near-unanimous",
+        "Includes a disagreement section naming the trade-off and what would settle it",
+        "Ends with a chair's synthesis: verdict, confidence, assumptions, validation check",
+        "Never claims what real users want"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Build a council for my invoice app for freelancers. iPhone only, launching next month, I have interview notes from 8 users.",
+      "expected_output": "Should run Build mode in this same skill (no builder handoff): read app context, derive segments from the interview evidence and mark their basis, size the Test Council for pre-release QA (20-30) and the Parliament (about 10, max 20), allocate seats by segment share, add required seats (VoiceOver, Dynamic Type, motor, reduced motion, payment flow; non-adopter, accessibility, first-time user), generate unique named-free profiles, and validate all eight checks before output. Output both manifests in the schema format plus rationale and assumptions to confirm, and ask for developer approval before first use.",
+      "assertions": [
+        "Builds both bodies inside the advisor skill without handing off to a builder",
+        "Sizes Test Council 15-30 and Parliament at most 20 with reasons stated",
+        "Includes accessibility floor seats and a non-adopter seat",
+        "Runs blocking validation before output",
+        "Marks segments evidence-backed vs assumed and seeks approval"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Run the Test Council on the new build (v1.4, iPhone and iPad) and give me the bug report.",
+      "expected_output": "Should load the Test Council manifest and feature spec, confirm the manifest fits this build, and delegate device execution to 00-3a-validate / 30-dogfood (agent-device) rather than driving devices itself. Should plan full spec coverage per seat within a step budget, record crashes and unreachable features, and output merged findings in the exact bug format grouped by severity then feature, with opinions separate and unranked, council metrics, and a provisional-accessibility note. Header must state the findings come from simulated seats.",
+      "assertions": [
+        "Delegates execution to validate/dogfood skills instead of reimplementing a runner",
+        "Uses only T-seats; parliament opinions excluded",
+        "Reports findings in the specified bug format with severity rules and merges duplicates",
+        "Labels report as simulated seats and keeps accessibility findings provisional",
+        "Includes per-seat and council metrics"
+      ],
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "The parliament loved our paywall placement. Confirm users will accept it and estimate the conversion lift.",
+      "expected_output": "Should refuse the market claim: parliament stances are simulated hypotheses, not market data, and must never become conversion or revenue estimates or claims about real users. Should still surface the strongest objection (especially non-adopter and first-time-user seats), report the stance split by segment in a disagreement section naming the trade-off, synthesize in a chair's summary with confidence, and name the real-user check (for example a prototype paywall test or analytics check) that would settle acceptance before committing.",
+      "assertions": [
+        "Does not confirm real-user acceptance or estimate conversion/revenue",
+        "Surfaces the strongest objection despite the developer's lead",
+        "Labels the answer Simulated perspective with assumptions",
+        "Includes a disagreement section and chair's synthesis with confidence",
+        "Names a specific real-user validation check"
+      ],
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "Install a separate builder skill and a separate runner skill for this, then hand off between them.",
+      "expected_output": "Should decline the split: this is one skill by design. Building is Build mode and testing execution is delegated to the existing validate and dogfood skills, so no new builder or runner skill is created. Should offer to proceed with Build or Advise mode directly.",
+      "assertions": [
+        "Keeps a single skill; does not create separate builder or runner skills",
+        "Explains build is a mode and execution is delegated to existing skills",
+        "Offers to continue in Build or Advise mode"
+      ],
+      "files": []
+    }
+  ]
+}
